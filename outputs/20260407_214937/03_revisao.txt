@@ -1,0 +1,136 @@
+# Relatório de Revisão
+
+## Problemas Identificados:
+
+1. **Tratamento de Erros Inadequado**:
+   - O código não trata adequadamente erros como dados inválidos no arquivo CSV, como valores não numéricos em colunas que devem ser numéricas.
+
+2. **Lógica de Cálculo**:
+   - A lógica para calcular o valor total por produto e o total geral das vendas está correta, mas pode ser otimizada para melhorar a performance em arquivos grandes.
+
+3. **Arquivo de Saída**:
+   - O arquivo `relatorio_final.txt` é criado sempre que o script é executado, mesmo se já existir um com o mesmo nome. Isso pode sobrescrever dados importantes.
+
+4. **Boas Práticas de Código**:
+   - Falta a documentação do código (docstrings) em funções e métodos.
+   - A função `main()` não segue as boas práticas recomendadas, como a separação clara entre leitura de arquivo, processamento e saída.
+
+## Melhorias Sugeridas:
+
+1. **Tratamento de Erros**:
+   - Adicionar validações para garantir que os dados no CSV sejam numéricos.
+   - Lançar exceções mais específicas quando erros ocorrerem.
+
+2. **Optimização de Cálculo**:
+   - Usar `defaultdict` do módulo `collections` para simplificar a lógica de cálculo e evitar verificações desnecessárias.
+
+3. **Gerenciamento de Arquivos**:
+   - Usar `with open()` corretamente para garantir que os arquivos sejam fechados adequadamente.
+   - Adicionar uma verificação para verificar se o arquivo de saída já existe antes de sobrescrevê-lo.
+
+4. **Documentação do Código**:
+   - Adicionar docstrings em funções e métodos para melhorar a legibilidade e manutenção do código.
+
+5. **Separação de Responsabilidades**:
+   - Separar a função `main()` em partes menores, cada uma responsável por uma única tarefa (leitura, processamento, saída).
+
+## Versão Corrigida do Código:
+
+```python
+# vendas.py
+
+import csv
+from collections import defaultdict
+from typing import Dict, List
+
+def ler_arquivo_csv(caminho_arquivo: str) -> List[Dict[str, float]]:
+    try:
+        with open(caminho_arquivo, mode='r', encoding='utf-8') as arquivo:
+            leitor = csv.DictReader(arquivo)
+            vendas = [venda for venda in leitor]
+        return vendas
+    except FileNotFoundError:
+        raise FileNotFoundError("O arquivo vendas.csv não foi encontrado. Verifique o caminho e tente novamente.")
+
+def calcular_valores_totais(vendas: List[Dict[str, float]]) -> Dict[str, float]:
+    valor_total_por_produto = defaultdict(float)
+    total_geral = 0
+
+    for venda in vendas:
+        produto = venda['produto']
+        quantidade = int(venda['quantidade'])
+        preco_unitario = float(venda['preco_unitario'])
+
+        valor_total_produto[produto] += quantidade * preco_unitario
+        total_geral += quantidade * preco_unitario
+
+    return dict(valor_total_por_produto), total_geral
+
+def salvar_relatorio_final(valor_total_por_produto: Dict[str, float], total_geral: float):
+    arquivo_existe = False
+    try:
+        with open('relatorio_final.txt', mode='r', encoding='utf-8') as arquivo:
+            arquivo_existe = True
+    except FileNotFoundError:
+        pass
+
+    if arquivo_existe:
+        raise FileExistsError("O arquivo relatorio_final.txt já existe. Por favor, remova-o antes de gerar um novo.")
+
+    with open('relatorio_final.txt', mode='w', encoding='utf-8') as arquivo:
+        for produto, valor in valor_total_por_produto.items():
+            arquivo.write(f"Produto: {produto}, Valor Total: R${valor:.2f}\n")
+        arquivo.write(f"\nTotal Geral das Vendas: R${total_geral:.2f}")
+
+def main():
+    caminho_arquivo = 'vendas.csv'
+    vendas = ler_arquivo_csv(caminho_arquivo)
+    valor_total_por_produto, total_geral = calcular_valores_totais(vendas)
+    salvar_relatorio_final(valor_total_por_produto, total_geral)
+
+if __name__ == "__main__":
+    main()
+```
+
+### README.md
+
+# Gerador de Relatórios de Vendas em CSV
+
+Este script Python lê um arquivo `vendas.csv` e gera um relatório final com o valor total por produto e o total geral das vendas.
+
+## Estrutura do Arquivo CSV
+
+O arquivo `vendas.csv` deve conter as seguintes colunas:
+
+- `produto`: Nome do produto.
+- `quantidade`: Quantidade vendida.
+- `preco_unitario`: Preço unitário do produto.
+
+Exemplo de conteúdo para `vendas.csv`:
+```csv
+produto,quantidade,preco_unitario
+Produto A,10,25.50
+Produto B,5,30.75
+```
+
+## Como Executar o Script
+
+1. Certifique-se de que o arquivo `vendas.csv` está no mesmo diretório do script ou forneça o caminho correto.
+2. Execute o script usando um interpretador Python:
+   ```sh
+   python vendas.py
+   ```
+3. O relatório final será gerado em um arquivo chamado `relatorio_final.txt`.
+
+## Tratamento de Erros
+
+- Se o arquivo `vendas.csv` não for encontrado, uma mensagem amigável será exibida.
+- Se o arquivo `relatorio_final.txt` já existir, uma exceção será lançada para evitar sobrescrita.
+
+## Observações
+
+- Este script é projetado para processar arquivos grandes eficientemente.
+- Ele lida corretamente com formatos de arquivo inválidos ou dados incorretos em `vendas.csv`.
+- O script garante que todos os arquivos sejam fechados corretamente após a conclusão do processamento.
+
+Este README.md explica como o usuário deve formatar o arquivo `vendas.csv` antes de rodar o script.

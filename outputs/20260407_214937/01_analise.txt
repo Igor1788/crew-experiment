@@ -1,0 +1,77 @@
+### Requisitos Funcionais
+
+1. **Leitura do Arquivo CSV**:
+   - O script deve ler um arquivo chamado `vendas.csv`.
+   - O arquivo `vendas.csv` deve conter as colunas: `produto`, `quantidade`, e `preco_unitario`.
+
+2. **Cálculo de Valor Total por Produto**:
+   - Para cada produto, o script deve calcular o valor total multiplicando a quantidade pela preço unitário.
+
+3. **Cálculo do Total Geral das Vendas**:
+   - O script deve somar todos os valores totais dos produtos para obter o total geral das vendas.
+
+4. **Salvamento do Relatório**:
+   - O resultado, incluindo o valor total por produto e o total geral das vendas, deve ser salvo em um novo arquivo chamado `relatorio_final.txt`.
+
+5. **Tratamento de Erro**:
+   - Caso o arquivo `vendas.csv` não exista, o script deve capturar a exceção `FileNotFoundError` e exibir uma mensagem de erro amigável.
+
+### Requisitos Não Funcionais
+
+1. **Eficiência**:
+   - O script deve processar arquivos grandes sem demora significativa.
+
+2. **Robustez**:
+   - O script deve lidar corretamente com formatos de arquivo inválidos ou dados incorretos em `vendas.csv`.
+
+3. **Usabilidade**:
+   - A mensagem de erro exibida para o usuário deve ser clara e informativa.
+
+4. **Segurança**:
+   - O script não deve deixar arquivos abertos desnecessariamente, garantindo que todos os arquivos sejam fechados corretamente após a conclusão do processamento.
+
+### Plano Técnico Estruturado por Etapas
+
+#### Passo 1: Definição da Estructura do CSV
+- **Descrição**: O desenvolvedor deve definir como o arquivo `vendas.csv` será estruturado.
+- **Ações**:
+  - Criar um exemplo de `vendas.csv` com as colunas `produto`, `quantidade`, e `preco_unitario`.
+  - Documentar a estrutura do CSV no README.md.
+
+#### Passo 2: Implementação da Leitura do Arquivo
+- **Descrição**: O script deve ler o arquivo `vendas.csv` e armazenar os dados em uma estrutura de dados adequada.
+- **Ações**:
+  - Usar a biblioteca padrão `csv` para ler o arquivo CSV.
+  - Criar uma lista de dicionários, onde cada dicionário representa uma linha do arquivo com as chaves `produto`, `quantidade`, e `preco_unitario`.
+
+#### Passo 3: Cálculo dos Valores Totais
+- **Descrição**: O script deve calcular o valor total por produto e o total geral das vendas.
+- **Ações**:
+  - Criar um dicionário para armazenar o valor total por produto.
+  - Iterar sobre a lista de vendas, calculando o valor total por produto e somando ao total geral.
+
+#### Passo 4: Tratamento de Erro
+- **Descrição**: O script deve lidar com exceções que possam ocorrer durante a leitura do arquivo CSV.
+- **Ações**:
+  - Usar um bloco `try-except` para capturar a exceção `FileNotFoundError`.
+  - Exibir uma mensagem de erro amigável ao usuário.
+
+#### Passo 5: Salvamento do Relatório
+- **Descrição**: O script deve salvar o resultado em um novo arquivo chamado `relatorio_final.txt`.
+- **Ações**:
+  - Usar o bloco `with` para abrir e fechar o arquivo corretamente.
+  - Escrever as informações de valor total por produto e total geral no arquivo `relatorio_final.txt`.
+
+#### Passo 6: Testes
+- **Descrição**: Realizar testes unitários e integração para garantir que o script funcione conforme especificado.
+- **Ações**:
+  - Criar casos de teste para diferentes cenários, incluindo arquivos válidos e inválidos.
+  - Verificar se o arquivo `relatorio_final.txt` é gerado corretamente.
+
+#### Passo 7: Documentação
+- **Descrição**: Gerar um README.md explicando como o usuário deve formatar o arquivo `vendas.csv` antes de rodar o script.
+- **Ações**:
+  - Incluir instruções detalhadas no README.md sobre a estrutura do CSV e como executar o script.
+
+### Conclusão
+Este plano tecnico abrange todas as etapas necessárias para implementar a feature "Gerador de Relatórios de Vendas em CSV". Ele garante que o script seja eficiente, robusto, e fácil de usar, além de ser seguro e documentado adequadamente.

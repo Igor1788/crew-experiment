@@ -1,0 +1,122 @@
+Produto: Notebook Modelo 001, Valor Total: R$111296.96
+Produto: Mouse Modelo 002, Valor Total: R$315183.40
+Produto: Teclado Modelo 003, Valor Total: R$48733.55
+Produto: Monitor Modelo 004, Valor Total: R$107697.59
+Produto: Webcam Modelo 005, Valor Total: R$748940.74
+Produto: Headset Modelo 006, Valor Total: R$384573.66
+Produto: SSD Modelo 007, Valor Total: R$4584.16
+Produto: Memoria Modelo 008, Valor Total: R$182282.40
+Produto: Placa Mae Modelo 009, Valor Total: R$23609.04
+Produto: Cabo USB Modelo 010, Valor Total: R$716288.58
+Produto: Notebook Modelo 011, Valor Total: R$353368.40
+Produto: Mouse Modelo 012, Valor Total: R$407157.50
+Produto: Teclado Modelo 013, Valor Total: R$1082602.20
+Produto: Monitor Modelo 014, Valor Total: R$940839.29
+Produto: Webcam Modelo 015, Valor Total: R$455125.40
+Produto: Headset Modelo 016, Valor Total: R$67424.50
+Produto: SSD Modelo 017, Valor Total: R$1125317.99
+Produto: Memoria Modelo 018, Valor Total: R$15034.51
+Produto: Placa Mae Modelo 019, Valor Total: R$54038.50
+Produto: Cabo USB Modelo 020, Valor Total: R$320998.35
+Produto: Notebook Modelo 021, Valor Total: R$56337.12
+Produto: Mouse Modelo 022, Valor Total: R$380304.56
+Produto: Teclado Modelo 023, Valor Total: R$1380902.66
+Produto: Monitor Modelo 024, Valor Total: R$68010.80
+Produto: Webcam Modelo 025, Valor Total: R$802459.50
+Produto: Headset Modelo 026, Valor Total: R$1174016.76
+Produto: SSD Modelo 027, Valor Total: R$172183.20
+Produto: Memoria Modelo 028, Valor Total: R$5154.84
+Produto: Placa Mae Modelo 029, Valor Total: R$271505.52
+Produto: Cabo USB Modelo 030, Valor Total: R$105239.21
+Produto: Notebook Modelo 031, Valor Total: R$136925.16
+Produto: Mouse Modelo 032, Valor Total: R$194980.50
+Produto: Teclado Modelo 033, Valor Total: R$470072.40
+Produto: Monitor Modelo 034, Valor Total: R$203237.30
+Produto: Webcam Modelo 035, Valor Total: R$277030.08
+Produto: Headset Modelo 036, Valor Total: R$985214.40
+Produto: SSD Modelo 037, Valor Total: R$67700.01
+Produto: Memoria Modelo 038, Valor Total: R$141257.60
+Produto: Placa Mae Modelo 039, Valor Total: R$62397.72
+Produto: Cabo USB Modelo 040, Valor Total: R$158770.95
+Produto: Notebook Modelo 041, Valor Total: R$911099.10
+Produto: Mouse Modelo 042, Valor Total: R$189766.72
+Produto: Teclado Modelo 043, Valor Total: R$422424.83
+Produto: Monitor Modelo 044, Valor Total: R$69041.06
+Produto: Webcam Modelo 045, Valor Total: R$42984.10
+Produto: Headset Modelo 046, Valor Total: R$195546.96
+Produto: SSD Modelo 047, Valor Total: R$21680.78
+Produto: Memoria Modelo 048, Valor Total: R$823094.79
+Produto: Placa Mae Modelo 049, Valor Total: R$348915.52
+Produto: Cabo USB Modelo 050, Valor Total: R$504231.84
+Produto: Notebook Modelo 051, Valor Total: R$1243099.95
+Produto: Mouse Modelo 052, Valor Total: R$101931.25
+Produto: Teclado Modelo 053, Valor Total: R$53596.08
+Produto: Monitor Modelo 054, Valor Total: R$466470.72
+Produto: Webcam Modelo 055, Valor Total: R$672639.92
+Produto: Headset Modelo 056, Valor Total: R$806421.40
+Produto: SSD Modelo 057, Valor Total: R$123251.04
+Produto: Memoria Modelo 058, Valor Total: R$108737.21
+Produto: Placa Mae Modelo 059, Valor Total: R$106633.60
+Produto: Cabo USB Modelo 060, Valor Total: R$147417.48
+Produto: Notebook Modelo 061, Valor Total: R$156163.56
+Produto: Mouse Modelo 062, Valor Total: R$443209.06
+Produto: Teclado Modelo 063, Valor Total: R$38213.34
+Produto: Monitor Modelo 064, Valor Total: R$914444.28
+Produto: Webcam Modelo 065, Valor Total: R$205613.12
+Produto: Headset Modelo 066, Valor Total: R$733617.44
+Produto: SSD Modelo 067, Valor Total: R$12256.56
+Produto: Memoria Modelo 068, Valor Total: R$120774.77
+Produto: Placa Mae Modelo 069, Valor Total: R$619883.00
+Produto: Cabo USB Modelo 070, Valor Total: R$758461.82
+Produto: Notebook Modelo 071, Valor Total: R$51314.34
+Produto: Mouse Modelo 072, Valor Total: R$110519.64
+Produto: Teclado Modelo 073, Valor Total: R$1060117.77
+Produto: Monitor Modelo 074, Valor Total: R$293200.02
+Produto: Webcam Modelo 075, Valor Total: R$587836.10
+Produto: Headset Modelo 076, Valor Total: R$711984.00
+Produto: SSD Modelo 077, Valor Total: R$837650.44
+Produto: Memoria Modelo 078, Valor Total: R$827089.00
+Produto: Placa Mae Modelo 079, Valor Total: R$187677.36
+Produto: Cabo USB Modelo 080, Valor Total: R$439478.40
+Produto: Notebook Modelo 081, Valor Total: R$792433.29
+Produto: Mouse Modelo 082, Valor Total: R$753900.51
+Produto: Teclado Modelo 083, Valor Total: R$1799.23
+Produto: Monitor Modelo 084, Valor Total: R$16139.30
+Produto: Webcam Modelo 085, Valor Total: R$520149.00
+Produto: Headset Modelo 086, Valor Total: R$1031546.22
+Produto: SSD Modelo 087, Valor Total: R$22068.66
+Produto: Memoria Modelo 088, Valor Total: R$767097.00
+Produto: Placa Mae Modelo 089, Valor Total: R$10760.04
+Produto: Cabo USB Modelo 090, Valor Total: R$609840.84
+Produto: Notebook Modelo 091, Valor Total: R$624354.90
+Produto: Mouse Modelo 092, Valor Total: R$25375.35
+Produto: Teclado Modelo 093, Valor Total: R$693167.40
+Produto: Monitor Modelo 094, Valor Total: R$67963.45
+Produto: Webcam Modelo 095, Valor Total: R$814492.11
+Produto: Headset Modelo 096, Valor Total: R$316214.34
+Produto: SSD Modelo 097, Valor Total: R$628028.25
+Produto: Memoria Modelo 098, Valor Total: R$215316.96
+Produto: Placa Mae Modelo 099, Valor Total: R$192091.20
+Produto: Cabo USB Modelo 100, Valor Total: R$671391.68
+Produto: Notebook Modelo 101, Valor Total: R$607371.75
+Produto: Mouse Modelo 102, Valor Total: R$85440.96
+Produto: Teclado Modelo 103, Valor Total: R$22930.88
+Produto: Monitor Modelo 104, Valor Total: R$19441.29
+Produto: Webcam Modelo 105, Valor Total: R$208598.04
+Produto: Headset Modelo 106, Valor Total: R$874.16
+Produto: SSD Modelo 107, Valor Total: R$59052.24
+Produto: Memoria Modelo 108, Valor Total: R$95088.70
+Produto: Placa Mae Modelo 109, Valor Total: R$438922.89
+Produto: Cabo USB Modelo 110, Valor Total: R$189705.12
+Produto: Notebook Modelo 111, Valor Total: R$500546.76
+Produto: Mouse Modelo 112, Valor Total: R$111390.01
+Produto: Teclado Modelo 113, Valor Total: R$1268315.36
+Produto: Monitor Modelo 114, Valor Total: R$420666.32
+Produto: Webcam Modelo 115, Valor Total: R$571672.14
+Produto: Headset Modelo 116, Valor Total: R$120400.72
+Produto: SSD Modelo 117, Valor Total: R$98949.00
+Produto: Memoria Modelo 118, Valor Total: R$231900.76
+Produto: Placa Mae Modelo 119, Valor Total: R$622156.80
+Produto: Cabo USB Modelo 120, Valor Total: R$56617.12
+
+Total Geral das Vendas: R$45551456.13

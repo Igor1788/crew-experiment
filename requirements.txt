@@ -3,3 +3,4 @@ crewai-tools
 langchain
 langchain-ollama
 python-dotenv
+pytest>=8.0.0
